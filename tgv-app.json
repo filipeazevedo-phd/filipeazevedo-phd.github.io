@@ -1,0 +1,26 @@
+{
+  "id": "/tgv.html",
+  "name": "Mapa TGV",
+  "short_name": "Mapa TGV",
+  "description": "Mapa não oficial do TGV Porto-Braga-Valença.",
+  "lang": "pt-PT",
+  "start_url": "/tgv.html",
+  "scope": "/tgv.html",
+  "display": "standalone",
+  "background_color": "#e1472f",
+  "theme_color": "#e1472f",
+  "icons": [
+    {
+      "src": "/tgv-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tgv-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

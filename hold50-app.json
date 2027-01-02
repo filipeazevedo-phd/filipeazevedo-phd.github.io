@@ -1,0 +1,26 @@
+{
+  "id": "/hold50.html",
+  "name": "Hold 50",
+  "short_name": "Hold 50",
+  "description": "Jogo didático sobre redes elétricas, de Filipe Azevedo.",
+  "lang": "pt-PT",
+  "start_url": "/hold50.html",
+  "scope": "/hold50.html",
+  "display": "standalone",
+  "background_color": "#2b1a3d",
+  "theme_color": "#2b1a3d",
+  "icons": [
+    {
+      "src": "/hold50-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/hold50-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
